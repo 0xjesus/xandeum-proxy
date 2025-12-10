@@ -1,0 +1,14 @@
+{
+  "name": "xandeum-prpc-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for Xandeum pRPC endpoints",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}

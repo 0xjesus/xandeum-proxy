@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: xandeum-proxy
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node index.js
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 10000
